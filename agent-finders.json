@@ -15,6 +15,13 @@
       "description": "Hugging Face's discovery service for agentic resources.",
       "search": "https://huggingface-hf-discover.hf.space/search",
       "mcp": "https://huggingface-hf-discover.hf.space/mcp"
+    },
+    {
+      "id": "ucpchecker",
+      "name": "UCP Checker",
+      "description": "Verified UCP storefronts, with what each one supports.",
+      "search": "https://ucpchecker.com/ard/search",
+      "mcp": "https://ucpchecker.com/mcp"
     }
   ]
 }
