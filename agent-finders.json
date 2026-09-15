@@ -18,8 +18,8 @@
     },
     {
       "id": "ucpchecker",
-      "name": "UCP Checker — commerce Agent Finder",
-      "description": "Verified Universal Commerce Protocol (UCP) storefronts an agent can transact with, observed continuously by UCP Checker. Each result carries the store's UCP profile, MCP endpoint, declared capabilities and a link to its public conformance record.",
+      "name": "UCP Checker",
+      "description": "Verified UCP storefronts, with what each one supports.",
       "search": "https://ucpchecker.com/ard/search",
       "mcp": "https://ucpchecker.com/mcp"
     }
